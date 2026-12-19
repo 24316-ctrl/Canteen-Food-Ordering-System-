@@ -1,0 +1,38 @@
+﻿/* ================================================
+   RESPONSIVE CSS - CANTEEN FOOD ORDERING SYSTEM
+   Mobile friendly: tablets + phones + laptops
+   ================================================ */
+
+/* Allow wide tables to scroll horizontally on small screens */
+.table-wrap{
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.table-wrap table{
+    min-width: 620px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Cards stack vertically on small screens */
+@media (max-width: 768px){
+    .container{ width:94%; margin:20px auto; padding:20px; box-sizing:border-box; }
+    .header{ font-size:22px; padding:15px; }
+    h2{ font-size:20px; }
+    input, select{ font-size:16px; padding:10px; box-sizing:border-box; }
+    .card{ width:90%; }
+    .cards{ display:block; }
+    button, .btn, .order{ width:100%; box-sizing:border-box; }
+    .logout{ position:static; text-align:center; margin-top:10px; }
+    .logout a{ display:inline-block; }
+    .welcome h1{ font-size:24px; }
+    .menu{ display:block; }
+    .card{ margin:12px auto; }
+}
+
+/* Extra small phones */
+@media (max-width: 480px){
+    .header{ font-size:18px; }
+    .container{ padding:15px; }
+}
