@@ -1,6 +1,6 @@
 <?php
 /* ======== RAZORPAY TEST KEYS ======== */
-define('RAZORPAY_KEY_ID',     'rzp_test_TU38CMXto81uvz');
-define('RAZORPAY_KEY_SECRET', 'mHqNl4Sl62GxuCV3lYoXlBPX');
+define('RAZORPAY_KEY_ID',     'YOUR_KEY_ID');
+define('RAZORPAY_KEY_SECRET', 'YOUR_KEY_SECRET');
 define('RAZORPAY_CURRENCY',   'INR');
 ?>
